@@ -18,6 +18,8 @@
 !README.md
 !RELEASE.md
 !CHANGELOG.md
+!AGENTS.md
+!CLAUDE.md
 
 # Exclude lock files
 *.lock.json
